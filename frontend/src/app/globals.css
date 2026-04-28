@@ -1,0 +1,77 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@700;800;900&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #080810;
+  color: white;
+  font-family: "Inter", sans-serif;
+}
+
+.galaxy-bg {
+  background:
+    radial-gradient(circle at 20% 10%, rgba(192, 132, 252, 0.18), transparent 28%),
+    radial-gradient(circle at 82% 20%, rgba(34, 211, 238, 0.14), transparent 26%),
+    radial-gradient(circle at 50% 90%, rgba(244, 114, 182, 0.12), transparent 34%),
+    #080810;
+}
+
+.particles,
+.particles::before,
+.particles::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(circle, rgba(255, 255, 255, 0.72) 1px, transparent 1px),
+    radial-gradient(circle, rgba(34, 211, 238, 0.55) 1px, transparent 1px);
+  background-position: 0 0, 28px 38px;
+  background-size: 110px 110px, 150px 150px;
+  animation: drift 30s linear infinite;
+  opacity: 0.24;
+}
+
+.particles::before {
+  animation-duration: 44s;
+  opacity: 0.16;
+  transform: scale(1.4);
+}
+
+.particles::after {
+  animation-duration: 58s;
+  opacity: 0.1;
+  transform: scale(1.9);
+}
+
+@keyframes drift {
+  from {
+    background-position: 0 0, 28px 38px;
+  }
+  to {
+    background-position: 360px 520px, 420px 600px;
+  }
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.055);
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  backdrop-filter: blur(18px);
+}
+
+.neon-text {
+  text-shadow:
+    0 0 12px rgba(192, 132, 252, 0.65),
+    0 0 32px rgba(34, 211, 238, 0.34);
+}
